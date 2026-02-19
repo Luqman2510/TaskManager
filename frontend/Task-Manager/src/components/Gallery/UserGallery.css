@@ -1,0 +1,29 @@
+.badge-card {
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  background: #f9f9f9;
+  text-align: center;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.badge-card.locked {
+  filter: grayscale(100%);
+  opacity: 0.5;
+}
+
+.badge-card.unlocked {
+  animation: popIn 0.6s ease forwards;
+  transform: scale(1);
+  opacity: 1;
+}
+
+@keyframes popIn {
+  0% {
+    transform: scale(0.5);
+    opacity: 0.2;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

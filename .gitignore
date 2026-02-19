@@ -1,0 +1,94 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.production.local
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS files
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Testing
+coverage/
+.nyc_output/
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+backend/uploads/
+backend/debug-*.js
+backend/test-*.js
+backend/check-*.js
+backend/clear-*.js
+backend/enable-*.js
+backend/fix-*.js
+backend/sync-*.js
+backend/cleanup-*.js
+
+# Root level test/debug files
+test-*.js
+test-*.md
+debug-*.js
+collaboration-ranking-test-script.js
+
+# Firebase
+.firebase/
+.firebaserc
+
+# Google Cloud
+.gcloud/
+gcloud-config/
+
+# Sensitive data
+*.pem
+*.key
+*.crt
+secrets/
+credentials/
+
+# Application specific
+frontend/Task-Manager/node_modules/
+frontend/Task-Manager/dist/
+frontend/Task-Manager/build/
+backend/node_modules/
+backend/dist/
+
+# Documentation (optional - remove if you want to include)
+# *.md
+
+# Batch scripts (optional - remove if you want to include)
+# *.bat
+

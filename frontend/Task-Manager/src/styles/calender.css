@@ -1,0 +1,76 @@
+/* Base event style */
+.rbc-event {
+  cursor: pointer;
+  padding: 6px 8px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: white;
+  border-left: 4px solid transparent;
+}
+
+/* Color by status (You can adjust based on your data keys) */
+.rbc-event.pending {
+  background-color: #facc15; /* yellow-400 */
+  border-left-color: #eab308; /* yellow-500 */
+  color: #1f2937; /* gray-800 */
+}
+
+.rbc-event.in-progress {
+  background-color: #60a5fa; /* blue-400 */
+  border-left-color: #3b82f6; /* blue-500 */
+}
+
+.rbc-event.completed {
+  background-color: #34d399; /* green-400 */
+  border-left-color: #10b981; /* green-500 */
+}
+
+/* You can also use priority if preferred */
+.rbc-event.high-priority {
+  background-color: #f87171; /* red-400 */
+  border-left-color: #ef4444; /* red-500 */
+}
+
+.rbc-event.medium-priority {
+  background-color: #fb923c; /* orange-400 */
+  border-left-color: #f97316; /* orange-500 */
+}
+
+.rbc-event.low-priority {
+  background-color: #a78bfa; /* purple-400 */
+  border-left-color: #8b5cf6; /* purple-500 */
+}
+
+/* Toolbar buttons */
+.rbc-toolbar button {
+  background: #f3f4f6;
+  border: none;
+  padding: 0.5rem 1rem;
+  margin: 0 0.25rem;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background 0.2s ease-in-out;
+}
+
+.rbc-toolbar button:hover {
+  background-color: #d1d5db;
+}
+
+.rbc-toolbar button.rbc-active {
+  background: #3b82f6;
+  color: white;
+}
+
+/* Calendar header and time gutter for clarity */
+.rbc-header {
+  background: #f9fafb;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.rbc-time-gutter {
+  background: #f3f4f6;
+  color: #374151;
+}
+
